@@ -1,0 +1,13 @@
+*.laz
+*.las
+*.tiff
+*.tif
+*.obj
+*.jpg
+*.jpeg
+*.png
+DSM/
+Mesh/
+Point Cloud/
+Orthomosaic/
+IMAGES/
